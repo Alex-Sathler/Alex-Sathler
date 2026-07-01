@@ -1,4 +1,6 @@
-## Hi there 👋
+# Hi, I'm Alex Sathler 👋
+
+Welcome to my GitHub profile!
 
 <!--
 **Alex-Sathler/Alex-Sathler** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
